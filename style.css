@@ -1,0 +1,166 @@
+/* 
+  SYDNEY FITNESS + LIFESTYLE 
+  Core Design System (Phase 1)
+*/
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Outfit:wght@600;700&display=swap');
+
+:root {
+  --color-black: #000000;
+  --color-white: #FFFFFF;
+  --color-accent: #C65A1E; /* Burnt Orange */
+  --color-gray-soft: #F9F9F9;
+  
+  --font-heading: 'Outfit', sans-serif;
+  --font-body: 'Inter', sans-serif;
+  
+  --spacing-unit: 8px;
+  --section-padding: 120px;
+  --mobile-padding: 60px;
+  
+  --transition: all 0.4s cubic-bezier(0.165, 0.84, 0.44, 1);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: var(--color-white);
+  color: var(--color-black);
+  font-family: var(--font-body);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Typography Hierarchy */
+h1, h2, h3 {
+  font-family: var(--font-heading);
+  text-transform: none;
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+}
+
+h1 {
+  font-size: clamp(3rem, 8vw, 6.5rem);
+  font-weight: 700;
+  margin-bottom: calc(var(--spacing-unit) * 4);
+}
+
+h2 {
+  font-size: clamp(2rem, 5vw, 3.5rem);
+  font-weight: 600;
+  margin-bottom: calc(var(--spacing-unit) * 3);
+}
+
+p {
+  font-size: 1.125rem;
+  font-weight: 300;
+  color: rgba(0,0,0,0.8);
+  max-width: 600px;
+}
+
+/* UI Components */
+.container {
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 0 40px;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 18px 36px;
+  border-radius: 4px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: var(--transition);
+  font-size: 0.9rem;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+
+.btn-primary {
+  background-color: var(--color-accent);
+  color: var(--color-white);
+  border: none;
+}
+
+.btn-primary:hover {
+  background-color: #A44A18;
+  transform: translateY(-2px);
+}
+
+.btn-outline {
+  background-color: transparent;
+  color: var(--color-black);
+  border: 1px solid var(--color-black);
+}
+
+.btn-outline:hover {
+  background-color: var(--color-black);
+  color: var(--color-white);
+}
+
+/* Section Spacing */
+section {
+  padding: var(--section-padding) 0;
+}
+
+@media (max-width: 768px) {
+  section {
+    padding: var(--mobile-padding) 0;
+  }
+  .container {
+    padding: 0 24px;
+  }
+}
+
+/* Editorial Grid */
+.routing-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  margin-top: 60px;
+}
+
+.routing-card {
+  position: relative;
+  aspect-ratio: 4/5;
+  background-color: #f0f0f0;
+  overflow: hidden;
+  display: flex;
+  align-items: flex-end;
+  padding: 40px;
+  text-decoration: none;
+  transition: var(--transition);
+}
+
+.routing-card:hover {
+  transform: scale(0.98);
+}
+
+.routing-card h3 {
+  color: var(--color-white);
+  z-index: 2;
+  font-size: 1.5rem;
+}
+
+.routing-card::after {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background: linear-gradient(transparent 60%, rgba(0,0,0,0.8));
+  z-index: 1;
+  pointer-events: none; /* Ensure click goes to the link */
+}
+
+@media (max-width: 992px) {
+  .routing-grid {
+    grid-template-columns: 1fr;
+  }
+}

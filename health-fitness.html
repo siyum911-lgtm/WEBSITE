@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Health & Fitness Hub | Sydney Fitness + Lifestyle</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="container" style="padding-top: 40px; padding-bottom: 40px; display: flex; justify-content: space-between; align-items: center;">
+        <a href="index.html" class="logo" style="text-decoration: none; color: black; font-family: var(--font-heading); font-weight: 700; font-size: 1.2rem; letter-spacing: 0.1em; text-transform: uppercase;">
+            SF+L
+        </a>
+        <nav style="display: flex; gap: 30px;">
+            <a href="index.html" style="text-decoration: none; color: rgba(0,0,0,0.5); font-size: 0.8rem; font-weight: 600; text-transform: uppercase;">Home</a>
+            <a href="health-fitness.html" style="text-decoration: none; color: black; font-size: 0.8rem; font-weight: 600; text-transform: uppercase;">Fitness Hub</a>
+        </nav>
+    </header>
+
+    <section class="container">
+        <div style="max-width: 800px; margin-bottom: 80px;">
+            <h1 id="hero-title">High-Performance<br>Consulting.</h1>
+            <p style="font-size: 1.25rem;">From local 1:1 coaching in Sydney to structured online programs, we provide the framework for your physical evolution.</p>
+        </div>
+
+        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 40px; margin-bottom: 120px;">
+            <div style="background: var(--color-gray-soft); padding: 60px; border-radius: 4px; display: flex; flex-direction: column; justify-content: space-between;">
+                <div>
+                    <h2 style="font-size: 2rem; margin-bottom: 20px;">1:1 Private Coaching</h2>
+                    <p style="margin-bottom: 40px;">Boutique personal training tailored to Sydney's high performers. CBD and Lidcombe locations.</p>
+                </div>
+                <a href="consultation.html" class="btn btn-outline">Start Coaching</a>
+            </div>
+            <div style="background: var(--color-black); color: white; padding: 60px; border-radius: 4px; display: flex; flex-direction: column; justify-content: space-between;">
+                <div>
+                    <h2 style="font-size: 2rem; margin-bottom: 20px; color: white;">Strong Start Program</h2>
+                    <p style="margin-bottom: 40px; color: rgba(255,255,255,0.7);">The essential 4-week foundation for anyone ready to master the basics and see real progress.</p>
+                </div>
+                <a href="strong-start.html" class="btn btn-primary">View Program</a>
+            </div>
+        </div>
+
+        <!-- Timetable Section -->
+        <div style="margin-bottom: 80px;">
+            <h2 style="margin-bottom: 40px;">Group Fitness Timetable</h2>
+            <div style="width: 100%; overflow-x: auto;">
+                <table style="width: 100%; border-collapse: collapse; font-size: 0.9rem;">
+                    <thead>
+                        <tr style="border-bottom: 2px solid black;">
+                            <th style="padding: 20px; text-align: left;">Class</th>
+                            <th style="padding: 20px; text-align: left;">Monday</th>
+                            <th style="padding: 20px; text-align: left;">Wednesday</th>
+                            <th style="padding: 20px; text-align: left;">Saturday</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr style="border-bottom: 1px solid #eee;">
+                            <td style="padding: 20px; font-weight: 600;">Foundations</td>
+                            <td style="padding: 20px;">06:00 AM</td>
+                            <td style="padding: 20px;">06:00 AM</td>
+                            <td style="padding: 20px;">08:00 AM</td>
+                        </tr>
+                        <tr style="border-bottom: 1px solid #eee;">
+                            <td style="padding: 20px; font-weight: 600;">Performance</td>
+                            <td style="padding: 20px;">05:30 PM</td>
+                            <td style="padding: 20px;">05:30 PM</td>
+                            <td style="padding: 20px;">10:00 AM</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p style="margin-top: 20px; font-size: 0.8rem; opacity: 0.5;">*Informational only. No booking required for group sessions.</p>
+        </div>
+    </section>
+
+    <script src="tracking.js"></script>
+</body>
+</html>

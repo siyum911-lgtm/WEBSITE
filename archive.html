@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Archive | Sydney Fitness + Lifestyle</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .archive-grid {
+            display: grid;
+            grid-template-columns: repeat(12, 1fr);
+            gap: 20px;
+        }
+        .archive-item {
+            background-color: var(--color-gray-soft);
+            overflow: hidden;
+            border-radius: 4px;
+        }
+        .item-tall { grid-column: span 4; aspect-ratio: 3/4; }
+        .item-wide { grid-column: span 8; aspect-ratio: 16/9; }
+        .item-small { grid-column: span 4; aspect-ratio: 1/1; }
+        
+        @media (max-width: 768px) {
+            .archive-item { grid-column: span 12 !important; }
+        }
+    </style>
+</head>
+<body>
+
+    <header class="container" style="padding-top: 40px; padding-bottom: 40px; display: flex; justify-content: space-between; align-items: center;">
+        <a href="index.html" class="logo" style="text-decoration: none; color: black; font-family: var(--font-heading); font-weight: 700; font-size: 1.2rem; letter-spacing: 0.1em; text-transform: uppercase;">
+            SF+L
+        </a>
+        <nav style="display: flex; gap: 30px;">
+            <a href="index.html" style="text-decoration: none; color: rgba(0,0,0,0.5); font-size: 0.8rem; font-weight: 600; text-transform: uppercase;">Home</a>
+            <a href="archive.html" style="text-decoration: none; color: black; font-size: 0.8rem; font-weight: 600; text-transform: uppercase;">Archive</a>
+        </nav>
+    </header>
+
+    <section class="container">
+        <div style="max-width: 600px; margin-bottom: 80px;">
+            <h1 id="hero-title">The Archive.</h1>
+            <p style="font-size: 1.125rem;">A curated selection of lifestyle, training, and architectural inspiration from the Sydney landscape.</p>
+        </div>
+
+        <div class="archive-grid">
+            <div class="archive-item item-wide" style="background-image: url('https://images.unsplash.com/photo-1517836762402-710383038a8e?auto=format&fit=crop&q=80&w=1200'); background-size: cover;"></div>
+            <div class="archive-item item-tall" style="background-image: url('https://images.unsplash.com/photo-1540206351-d6465b3ac5c1?auto=format&fit=crop&q=80&w=600'); background-size: cover;"></div>
+            <div class="archive-item item-small" style="background-image: url('https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&q=80&w=600'); background-size: cover;"></div>
+            <div class="archive-item item-small" style="background-image: url('https://images.unsplash.com/photo-1470252649358-96f3e8053218?auto=format&fit=crop&q=80&w=600'); background-size: cover;"></div>
+            <div class="archive-item item-small" style="background-image: url('https://images.unsplash.com/photo-1517404215738-15263e9f9178?auto=format&fit=crop&q=80&w=600'); background-size: cover;"></div>
+        </div>
+    </section>
+
+    <footer class="container" style="padding: 80px 40px; text-align: center; border-top: 1px solid #eee;">
+        <p style="font-size: 0.8rem; opacity: 0.5;">EDITORIAL CURATION &copy; 2024</p>
+    </footer>
+
+    <script src="tracking.js"></script>
+</body>
+</html>

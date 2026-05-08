@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Collaborate | Sydney Fitness + Lifestyle</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        input, textarea {
+            width: 100%;
+            padding: 15px;
+            margin-bottom: 20px;
+            border: 1px solid #eee;
+            border-radius: 4px;
+            font-family: var(--font-body);
+            font-size: 1rem;
+        }
+        input:focus, textarea:focus {
+            outline: none;
+            border-color: var(--color-accent);
+        }
+    </style>
+</head>
+<body>
+
+    <header class="container" style="padding-top: 40px; padding-bottom: 40px; display: flex; justify-content: space-between; align-items: center;">
+        <a href="index.html" class="logo" style="text-decoration: none; color: black; font-family: var(--font-heading); font-weight: 700; font-size: 1.2rem; letter-spacing: 0.1em; text-transform: uppercase;">
+            SF+L
+        </a>
+        <nav style="display: flex; gap: 30px;">
+            <a href="index.html" style="text-decoration: none; color: rgba(0,0,0,0.5); font-size: 0.8rem; font-weight: 600; text-transform: uppercase;">Home</a>
+            <a href="collaborate.html" style="text-decoration: none; color: black; font-size: 0.8rem; font-weight: 600; text-transform: uppercase;">Collaborate</a>
+        </nav>
+    </header>
+
+    <section class="container">
+        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 80px;">
+            <div>
+                <h1 id="hero-title">Strategic<br>Partnerships.</h1>
+                <p style="font-size: 1.125rem; margin-bottom: 40px;">We collaborate with brands that share our commitment to performance, design, and Sydney’s premium lifestyle.</p>
+                <div style="font-size: 0.9rem; opacity: 0.6;">
+                    <p style="margin-bottom: 10px;">• Brand Ambassadorships</p>
+                    <p style="margin-bottom: 10px;">• Content Curation</p>
+                    <p style="margin-bottom: 10px;">• Corporate Wellness</p>
+                </div>
+            </div>
+            <div style="background: var(--color-gray-soft); padding: 40px; border-radius: 4px;">
+                <form id="collab-form">
+                    <label style="font-weight: 600; font-size: 0.8rem; text-transform: uppercase; display: block; margin-bottom: 10px;">Full Name</label>
+                    <input type="text" placeholder="e.g. James Smith" required>
+                    
+                    <label style="font-weight: 600; font-size: 0.8rem; text-transform: uppercase; display: block; margin-bottom: 10px;">Brand / Company</label>
+                    <input type="text" placeholder="e.g. Premium Brand Ltd" required>
+                    
+                    <label style="font-weight: 600; font-size: 0.8rem; text-transform: uppercase; display: block; margin-bottom: 10px;">Enquiry Type</label>
+                    <input type="text" placeholder="How can we work together?">
+                    
+                    <label style="font-weight: 600; font-size: 0.8rem; text-transform: uppercase; display: block; margin-bottom: 10px;">Message</label>
+                    <textarea rows="5" placeholder="Share your vision..."></textarea>
+                    
+                    <button type="submit" class="btn btn-primary" style="width: 100%;">Send Proposal</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <script src="tracking.js"></script>
+</body>
+</html>
